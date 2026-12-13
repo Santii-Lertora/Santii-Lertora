@@ -1,18 +1,12 @@
-<h1 align="center">Hi there 👋 I'm Lautaro López</h1>
+<h1 align="center">Hi there 👋 I'm Santiago Lertora</h1>
 
 <p align="center">
-  Software Development Student · Backend Development · Game Development
+  Software Development Student · Backend Development
 </p>
 
-## 💫 About Me:
+## About Me:
 
-- 🎓 Currently studying software development and learning about software architecture, design patterns, web development and networking.
-- 💻 Mainly working with Java, Spring and Maven.
-- 🎮 Exploring game development with Unity, currently working on 2D projects.
-- 🚀 Interested in backend development, software architecture, and full-stack applications.
-- 🧠 I enjoy tackling real-world problems through software development, building practical solutions while continuously learning and exploring new technologies.
-
-## 🛠️ Tech Stack
+##  Tech Stack
 
 ### Languages
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
