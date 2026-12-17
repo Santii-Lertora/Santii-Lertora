@@ -1,7 +1,7 @@
 <h1 align="center">Hi there 👋 I'm Santiago Lertora</h1>
 
 <p align="center">
-  Software Development Student · Backend Development
+Software engineering student
 </p>
 
 ## About Me:
